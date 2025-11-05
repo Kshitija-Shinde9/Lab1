@@ -1,0 +1,23 @@
+Name,EmailAddress,Rank,CourseId
+Dr. John Smith,prof001@university.edu,Professor,CS101
+Dr. Sarah Johnson,prof002@university.edu,Professor,CS102
+Dr. Michael Brown,prof003@university.edu,Professor,CS201
+Dr. Emily Davis,prof004@university.edu,Professor,CS202
+Dr. Robert Wilson,prof005@university.edu,Professor,CS301
+Dr. Lisa Anderson,prof006@university.edu,Professor,CS302
+Dr. David Miller,prof007@university.edu,Professor,CS401
+Dr. Jennifer Garcia,prof008@university.edu,Professor,CS402
+Dr. James Rodriguez,prof009@university.edu,Professor,MATH101
+Dr. Mary Martinez,prof010@university.edu,Professor,MATH201
+Dr. William Lee,prof011@university.edu,Professor,MATH301
+Dr. Patricia Taylor,prof012@university.edu,Professor,MATH401
+Dr. Charles Thomas,prof013@university.edu,Professor,ENG101
+Dr. Linda Jackson,prof014@university.edu,Professor,ENG201
+Dr. Daniel White,prof015@university.edu,Professor,PHYS101
+Dr. Barbara Harris,prof016@university.edu,Professor,PHYS201
+Dr. Christopher Clark,prof017@university.edu,Professor,CHEM101
+Dr. Nancy Lewis,prof018@university.edu,Professor,BIO101
+Dr. Matthew Walker,prof019@university.edu,Professor,ECON101
+Dr. Susan Hall,prof020@university.edu,Professor,PSYC101
+cc,cc@gmail.com,cc,cc
+Dr. Emily chan,prof100@university.edu,IT,CS101

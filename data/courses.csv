@@ -1,0 +1,21 @@
+CourseId,Credits,CourseName,Description
+CS101,3,Introduction to Computer Science,Basic programming concepts and algorithms
+CS102,3,Data Structures,Arrays linked lists trees and graphs
+CS201,4,Object-Oriented Programming,OOP principles and design patterns
+CS202,4,Database Systems,SQL database design and management
+CS301,4,Software Engineering,Software development lifecycle and methodologies
+CS302,4,Computer Networks,Network protocols and distributed systems
+CS401,4,Machine Learning,AI algorithms and data analysis
+CS402,4,Computer Graphics,Graphics programming and visualization
+MATH101,3,Calculus I,Differential and integral calculus
+MATH201,4,Linear Algebra,Matrices vectors and vector spaces
+MATH301,4,Statistics,Probability and statistical analysis
+MATH401,4,Advanced Mathematics,Complex analysis and advanced topics
+ENG101,3,English Composition,Academic writing and communication
+ENG201,3,Literature,Classic and modern literary works
+PHYS101,4,Physics I,Mechanics and thermodynamics
+PHYS201,4,Physics II,Electricity magnetism and optics
+CHEM101,4,General Chemistry,Chemical principles and reactions
+BIO101,4,Biology,Cell biology and life sciences
+ECON101,3,Economics,Microeconomics and macroeconomics
+PSYC101,3,Psychology,Human behavior and mental processes

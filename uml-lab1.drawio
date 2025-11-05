@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.9">
+  <diagram id="StudentGradesUML" name="Student Grades UML">
+    <mxGraphModel dx="1504" dy="996" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Login" value="Login &lt;br&gt;------------------ &lt;br&gt;EmailId&lt;br&gt;Password &lt;br&gt;Role" style="rounded=1;whiteSpace=wrap;html=1;align=center;fontSize=13;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="380" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Professor" value="Professor&lt;div&gt;------------------&lt;/div&gt;&lt;div&gt;Name&lt;/div&gt;&lt;div&gt;EmailAddress&lt;/div&gt;&lt;div&gt;Rank&lt;/div&gt;&lt;div&gt;CourseId&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fontSize=13;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="200" y="250" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Student" value="Student &lt;br&gt;------------------ &lt;br&gt;FirstName &lt;br&gt;LastName &lt;br&gt;EmailAddress &lt;br&gt;CourseId &lt;br&gt;ProfId &lt;br&gt;Grades &lt;br&gt;Marks" style="rounded=1;whiteSpace=wrap;html=1;align=center;fontSize=13;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="600" y="200" width="180" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Course" value="Course&lt;div&gt;------------------&lt;/div&gt;&lt;div&gt;CourseId&lt;/div&gt;&lt;div&gt;Credits&lt;/div&gt;&lt;div&gt;CourseName&lt;/div&gt;&lt;div&gt;Description&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;fontSize=13;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="200" y="450" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Grade" value="Grade &lt;br&gt;------------------ &lt;br&gt;GradeId &lt;br&gt;Grade &lt;br&gt;MarksRange" style="rounded=1;whiteSpace=wrap;html=1;align=center;fontSize=13;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="600" y="450" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="prof_inherits_login" value="IS-A" style="endArrow=block;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="Professor" target="Login" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stud_inherits_login" value="IS-A" style="endArrow=block;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="Student" target="Login" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="prof_teaches_course" value="1 → * teaches" style="endArrow=block;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="Professor" target="Course" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="student_enrolls_course" value="* ↔ * enrolls in" style="endArrow=block;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="Student" target="Course" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="student_has_grade" value="1 → 1 has" style="endArrow=block;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="Student" target="Grade" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
